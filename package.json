@@ -35,7 +35,7 @@
     "better-sqlite3": "^11.0.0",
     "electron-updater": "^6.3.9",
     "lucide-react": "^1.14.0",
-    "music-metadata": "^10.2.0",
+    "music-metadata": "^11.16.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "zustand": "^4.5.4"
