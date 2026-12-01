@@ -12,7 +12,7 @@
   <a href="https://github.com/TerraByte-Dev/TerraPlayer/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/TerraByte-Dev/TerraPlayer?color=00FF88&label=release"></a>
   <a href="https://github.com/TerraByte-Dev/TerraPlayer/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/download-Windows-00FF88?logo=windows"></a>
   <img alt="100% offline" src="https://img.shields.io/badge/100%25-offline-00FF88">
-  <img alt="Electron 32 · React 18 · TypeScript" src="https://img.shields.io/badge/Electron%2032-React%2018%20%C2%B7%20TypeScript-00FF88">
+  <img alt="Electron 45 · React 18 · TypeScript" src="https://img.shields.io/badge/Electron%2045-React%2018%20%C2%B7%20TypeScript-00FF88">
 </p>
 
 <p align="center">
