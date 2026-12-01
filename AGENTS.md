@@ -9,7 +9,7 @@ Read this, then `README.md`. For deeper detail: `AUDIO.md`, `VISUALIZER.md`, `SE
 
 ## What this is
 
-TerraPlayer is an offline, local-first desktop music player built with Electron 32, React 18, TypeScript, zustand and Tailwind.
+TerraPlayer is an offline, local-first desktop music player built with Electron 45, React 18, TypeScript, zustand and Tailwind.
 The library is a local SQLite database (`better-sqlite3`, stored in Electron's `userData` directory). Audio reaches
 the renderer through a custom in-process `hub://` stream protocol that supports range requests. The project is MIT-licensed
 and is owned and maintained by TerraByte Solutions LLC (@TerraByte-Dev). It has to stay **lightweight**, so that nobody
