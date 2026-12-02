@@ -78,5 +78,8 @@
         "to": "download_music.py"
       }
     ]
+  },
+  "overrides": {
+    "tar": "^8.0.5"
   }
 }
